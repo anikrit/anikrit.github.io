@@ -276,7 +276,7 @@ window.PORTFOLIO_DATA = {
     profiles: [
       { platform: "TryHackMe", handle: "your-username", url: "https://tryhackme.com/p/your-username", stat: "Add rank / rooms completed" },
       { platform: "Hack The Box", handle: "your-username", url: "https://app.hackthebox.com/profile/0000", stat: "Add rank / machines owned" },
-      { platform: "GitHub", handle: "Anikritshrestha", url: "https://github.com/Anikritshrestha", stat: "Tools, scripts and writeups" }
+      { platform: "GitHub", handle: "anikrit", url: "https://github.com/anikrit", stat: "Tools, scripts and writeups" }
     ],
     timeline: [
       {
